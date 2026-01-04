@@ -12,8 +12,8 @@ export const PORTFOLIO_IMAGES: Record<string, BgTexture> = {
   },
 
   VOX_ORCHESTRATOR: {
-    default: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1200',
-    hover: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1200',
+    default: '/images/image2-1.png',
+    hover: '/images/image2-2.png',
   },
 
   BOTANICAL_CMS: {
