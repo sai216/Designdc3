@@ -1,0 +1,9 @@
+{
+  "name": "GSx Decensat DC3 Design",
+  "description": "Decensat Design & Development",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
