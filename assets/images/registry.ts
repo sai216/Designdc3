@@ -7,13 +7,13 @@ export type BgTexture = {
 
 export const PORTFOLIO_IMAGES: Record<string, BgTexture> = {
   QUANTUM_LEDGER: {
-    default: '/images/image1-1.png',
-    hover: '/images/image1-2.png',
+    default: 'assets/image1-1.png',
+    hover: 'assets/image1-2.png',
   },
 
   VOX_ORCHESTRATOR: {
-    default: '/images/image2-1.png',
-    hover: '/images/image2-2.png',
+    default: 'assets/image2-1.png',
+    hover: 'assets/image2-2.png',
   },
 
   BOTANICAL_CMS: {
